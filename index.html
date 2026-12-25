@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css"> 
+    <href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <main class="game-container">
+
+        <header class="game-header">
+            <div class="crown"><i class="fa-solid fa-crown"></i></div>
+            <h1>SNAKE <span> GAME </span></h1>
+            <p>😋 EAT, 📈 GROW , ⏳ SERVIVE </p>
+        </header>
+
+        <section class="infos">
+            <div class="info high-score">
+                <span class="icon"> 🏆 </span>
+                <div>
+                    <h3> High Score: </h3>
+                    <span id="high-score">00</span>
+                </div>
+            </div>
+
+            <div class="info score">
+                <span class="icon"> 🎯 </span>
+                    <h3> Score: </h3>
+                        <span id="score">00</span>
+                </div>
+            </div>
+
+                <div class="info time">
+                    <span class="icon"> 🕰️ </span>
+                    <div>
+                        <h3> Time: </h3>
+                        <span id="time"> 00:00 </span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="board-cotainer">
+                <canvas id="board" width="1000" height="500"></canvas>
+            </div>
+
+            <div class="game-message" id="message">
+                   Press any key to start.
+            </div>
+
+            <button id="restart">Resart Game</button>
+
+            <p class="instruction">
+                Use Arrow Keys or WASD to move.
+            </p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
